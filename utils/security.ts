@@ -1,7 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
-*/
 
 // --- Hashing Utilities ---
 
@@ -66,7 +62,7 @@ export const calculateEntropy = (password: string): number => {
 
 export const getStrengthScore = (password: string): { score: number; label: string; color: string } => {
   const entropy = calculateEntropy(password);
-  
+
   if (entropy < 28) return { score: 1, label: 'Very Weak', color: 'bg-red-500' };
   if (entropy < 36) return { score: 2, label: 'Weak', color: 'bg-orange-500' };
   if (entropy < 60) return { score: 3, label: 'Reasonable', color: 'bg-yellow-500' };
