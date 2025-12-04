@@ -1,7 +1,3 @@
-/**
- * @license
- * SPDX-License-Identifier: Apache-2.0
-*/
 
 import { GoogleGenAI, Type } from "@google/genai";
 
@@ -70,7 +66,7 @@ export const analyzePasswordWithAI = async (password: string): Promise<{
 
     const text = response.text;
     if (!text) throw new Error("No response from AI");
-    
+
     return JSON.parse(text);
   } catch (error) {
     console.error("AI Analysis failed:", error);
